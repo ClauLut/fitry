@@ -1,0 +1,385 @@
+{
+  "main": {
+    "header": "Willkommen in der App",
+    "navigation": {
+      "Training": "Training",
+      "Community": "Community",
+      "Chat": "Chat",
+      "Profile": "Profil"
+    },
+    "elements": {
+      "cancel": "Abbrechen",
+      "okey": "Okey",
+      "delete": "Löschen",
+      "save": "Speichern",
+      "close": "Schließen",
+      "back": "Zurück"
+    },
+    "actionMenu": {
+      "edit": "Bearbeiten",
+      "sharePlan": "Plan teilen"
+    },
+    "successMessages": {
+      "dataSaved": "Deine Änderungen wurden erfolgreich gespeichert."
+    },
+    "errorMessages": {
+      "errorOccured": "Leider ist ein Fehler aufgetreten. Bitte versuche es später erneut.",
+      "maxWorkoutAlreadyReached": "Bei einem wöchentlichen Trainingsplan kannst du maximal sieben Workouts anlegen. Bitte lösche ein Workout, um ein Neues anzulegen."
+    },
+    "loadingMessages": {
+      "saving": "Speichern...",
+      "loading": "Laden...",
+      "loadMore": "Mehr laden..."
+    }
+  },
+  "imprint": {
+    "infoFitry": "Fitry ist eine innovative Fitness-Community-App, die entwickelt wurde, um das Problem der fehlenden Motivation und des fehlenden Wissens zu lösen, wenn man alleine trainiert. Unser Ziel ist es, eine Plattform zu schaffen, auf der Nutzer ihre Fitnessziele erreichen und sich gegenseitig unterstützen und motivieren können. Mit Fitry können die Nutzer ganz einfach Trainingspläne erstellen und ihre Fortschritte dokumentieren. Sie können ihre Pläne mit anderen teilen und erhalten Feedback von erfahrenen Trainern, um ihre Ziele effektiver zu erreichen. Die Nutzer können sich auch mit anderen Mitgliedern der Community verbinden, um Erfahrungen auszutauschen, Tipps zu erhalten und gemeinsam ihre Fitnessziele zu erreichen.",
+    "whatIsFitry": "Was ist Fitry?",
+    "titleImprint": "Impressum",
+    "whoIsBehind": "Wer steht hinter Fitry?",
+    "team": "Das Fitry-Team besteht aus MultiMediaTechnology (MMT)-Entwicklern, die sicherstellen, dass die App benutzerfreundlich und intuitiv ist. Juliane Mohr (Projektleiterin), Claudia Lutnik und Elizaveta Zaburunova sind für die Webprogrammierung, sowohl Frontend als auch Backend, sowie für das UI/UX-Design verantwortlich.",
+    "contactUs": "Kontaktiere uns",
+    "responsible": "Verantwortliche Person"
+  },
+  "community": {
+    "search": "Suchen",
+    "searchForConnections": "Suche nach neuen Verbindungen...",
+    "searchForFitFriends": "Suche nach FitFriends...",
+    "searchForGymGroups": "Suche nach GymGroups...",
+    "noMoreUsers": "Keine weiteren User gefunden...",
+    "noMoreGymGroups": "Keine weiteren GymGroups gefunden...",
+    "newPosting": "neuer Post",
+    "newPostings": "neue Posts",
+    "noMorePosts": "Das waren alle Posts...",
+    "noPostsYet": "Es wurden noch keine Posts von dir erstellt...",
+    "noPostsInCommunity": "Deine FitFriends oder GymGroups haben noch nichts geposted...",
+    "comingSoon": "Die Community-Seite ist bald soweit...",
+    "feed": "Feed",
+    "currentlyWorkingOut": "derzeit trainieren:",
+    "createNewPost": {
+      "postPhoto": "Foto posten",
+      "postBeforeAfterPhoto": "Vorher/Nachher-Foto posten",
+      "postStatus": "Status posten",
+      "newPhotoPost": "Neuen Post mit Bild erstellen",
+      "newStatusPost": "Neuen Status erstellen",
+      "newBeforeAfter": "Neuen Vorher/Nachher-Post erstellen",
+      "uploadPicture": "Bild hochladen",
+      "uploadBeforePicture": "Vorher-Bild hochladen",
+      "uploadAfterPicture": "Nachher-Bild hochladen",
+      "addTitle": "Überschrift hinzufügen",
+      "titleLabel": "Überschrift",
+      "captionLabel": "Beschreibung",
+      "caption": "Was willst du der Community mitteilen?",
+      "labelWhoCanSee": "Empfänger",
+      "whocanSee": "Wer kann deinen Post sehen?",
+      "postButton": "Posten",
+      "successPost": "Dein Beitrag wurde erfolgreich geposted.",
+      "clickToUpload": "Klicke hier, um ein Bild hochzuladen"
+    }
+  },
+  "training": {
+    "trainingOverview": {
+      "readyForAChallenge": "Bereit für eine Challenge?",
+      "yourPlans": "Deine Trainingspläne",
+      "noPlans": "Du hast noch keine Pläne angelegt...",
+      "createNewPlan": "Neuen Plan erstellen",
+      "totalOf": "Du hast insgesamt",
+      "workoutsThisMonth": "Workouts dieses Monat gemacht.",
+      "comparingTo": "Im Vergleich zum letzten Monat hast du deine Gewichte gesteigert um: ",
+      "congrats": "Gratuliere!",
+      "exerciseMostProgress": "Die Übung, mit der du am meisten Fortschritt dieses Monat erzielt hast:",
+      "trackAWorkout": "Protokolliere ein Workout in diesem Monat und dir wird bald dein Fortschritt angezeigt...",
+      "tabOverview": "Übersicht",
+      "tabProgress": "Fortschritt"
+    },
+    "exercise": {
+      "reps": "WH",
+      "skipped": "ausgelassen",
+      "skip": "auslassen",
+      "yourSets": "Deine Sätze",
+      "infoMessageNoLogs": "Sieht so aus, als hättest du noch kein Training mit dieser Übung protokolliert. Geh zurück zur Workout Übersicht und klicke auf 'Workout starten', dann komm zurück zur Übersicht der Übung und tracke deinen Fortschritt!",
+      "titleTrackYourExercise": "Protokolliere diese Übung",
+      "titleYourProgress": "Dein Fortschritt",
+      "tabNameOverview": "Übersicht",
+      "tabNameProgress": "Fortschritt",
+      "weight": "Gewicht"
+    },
+    "trainingUnitOverview": {
+      "editModus": "Editiermodus ",
+      "cantChangeWorkoutType": "Leider kannst du den Workouttyp nicht zu 'wöchentlich' ändern, da du mehr als 7 Workouts in deinem Plan hast. Bitte entferne Workouts..."
+    },
+    "unitTypes": {
+      "exercise": "Übung",
+      "plan": "Trainingsplan",
+      "workout": "Workout"
+    },
+    "createNewExercise": {
+      "addNewExercise": "Neue Übung hinzufügen",
+      "labelSelectExercise": "Übung auswählen oder neue erstellen...",
+      "labelMuscleGroups": "Muskelgruppen",
+      "labelNotes": "Notizen",
+      "labelAlternativeExercise": "Alternative Übung",
+      "labelAlternativeName": "Name alternative Übung",
+      "buttonLabelAlternative": "Alternative Übung hinzufügen",
+      "buttonLabelSave": "Übung Speichern",
+      "infoTextAlternative": "Deine Lieblingsübung oder dein Lieblingsgerät ist oft besetzt? Klicke, um eine alternative Übung hinzuzufügen, die du machst, wenn deine Übung nicht frei ist."
+    },
+    "createNewPlan": {
+      "createNewWeekdayPlan": "Erstelle einen wöchentlichen Plan",
+      "createNewSequentialPlan": "Erstelle einen fortlaufenden Plan",
+      "labelPlanName": "Name Trainingsplan",
+      "headingTypeSplitWorkouts": "Wie möchtest du deine Workouts planen?",
+      "weekdayDescription": "Wenn deine Workouts tagesabhängig sind ... z.B. jeden Montag machst du ”Schultern, Bizeps, Rücken”-Workout",
+      "sequentialDescription": "Wenn deine Workouts eine feste Reihenfolge haben sollen... z.B. Tag 1: “Rücken“, Tag 2: “Beine”",
+      "createNewPlanButton": "Neuen Plan erstellen"
+    },
+    "plan": {
+      "Weekdays": "wöchentlich",
+      "Sequential": "fortlaufend"
+    },
+    "createNewWorkout": {
+      "titleCreateNewWorkout": "Neues Workout erstellen",
+      "workoutName": "Name Workout",
+      "labelNotes": "Notizen",
+      "addWorkout": "Workout hinzufügen"
+    },
+    "editExercise": {
+      "titleEditExercise": "Übung bearbeiten",
+      "exerciseName": "Name Übung"
+    },
+    "sharePlan": {
+      "infoModalSuccess": "Dein Trainingsplan wurde erfolgreich geteilt!",
+      "sorry": "Sorry!",
+      "congrats": "Gratulation!",
+      "errorModal": "Wir konnten deinen Trainingsplan nicht teilen. Bitte versuche es später erneut.",
+      "titleSharePlan": "Trainingsplan teilen",
+      "noFitFriends": "Entschuldigung... Du hast noch keine FitFriends, mit denen du deinen Plan teilen kannst.",
+      "withWhom": "Mit wem?",
+      "yourMessage": "Deine Nachricht",
+      "sharePlanButton": "Teilen"
+    },
+    "training": {
+      "noWorkoutsYet": "Derzeit hast du noch keine Workouts angelegt...",
+      "addWorkout": "Workout hinzufügen",
+      "addRestday": "Restday hinzufügen",
+      "alreadyWorkoutsForEachDay": "Du hast bereits für jeden Wochentag ein Workout hinzugefügt...",
+      "by": "von",
+      "yourWorkouts": "Deine Workouts"
+    },
+    "workout": {
+      "couldNotBeLoaded": "Leider ist etwas schiefgelaufen. Die Übungen konnten nicht geladen werden...",
+      "noExercisesYet": "Derzeit hast du noch keine Übungen in diesem Workout hinzugefügt...",
+      "addExercise": "Übung hinzufügen",
+      "startWorkout": "Workout starten",
+      "finishWorkout": "Workout beenden"
+    }
+  },
+  "profile": {
+    "noMoreNotifications": "Das waren alle Benachrichtigungen...",
+    "noFitFriends": "Du hast noch keine FitFriends...",
+    "noGymGroups": "Du hast noch keine GymGroups...",
+    "seeAll": "Alle ansehen",
+    "createNewPassword": {
+      "passwordResetSuccess": "Dein Passwort wurde erfolgreich zurückgesetzt. Bitte prüfe deine E-Mails...",
+      "errorPasswordReset": "Wir konnten dein Passwort nicht zurücksetzen. Bitte versuche es später erneut",
+      "resetPassword": "Passwort zurücksetzen",
+      "email": "E-Mail",
+      "passwordUpdatedSuccess": "Passwort wurde aktualisiert.",
+      "errorUpdating": "Wir konnten dein Password nicht ändern. Bitte versuche es später erneut",
+      "createNewPassword": "Neues Passwort erstellen",
+      "savePassword": "Passwort speichern"
+    },
+    "signIn": {
+      "titleSignIn": "Sign In",
+      "forgotPassword": "Passwort vergessen?",
+      "invalidCredentials": "Das Passwort stimmt nicht mit dem Benutzernamen überein. Bitte versuche es erneut."
+    },
+    "signUp": {
+      "signupAsGymGroup": "Als GymGroup registrieren",
+      "firstname": "Vorname",
+      "lastname": "Zuname",
+      "infoAboutGym": "Informationen über die GymGroup",
+      "groupName": "Name GymGroup",
+      "street": "Straße",
+      "zipCode": "Postleitzahl",
+      "city": "Stadt",
+      "country": "Land",
+      "companyName": "Firmenname",
+      "info": "Info",
+      "signUp": "Registrieren",
+      "userCreatedSuccess": "GymGroup wurde erstellt.",
+      "signUpAsFitFriend": "Als FitFriend registrieren",
+      "waitingForEmailConfirmation": "Bitte prüfe deine E-Mails und bestätige deine E-Mail-Adresse...",
+      "username": "Benutzername",
+      "dataPrivacy": "Ich bin damit einverstanden, dass meine angegebenen Daten von der App gespeichert und verarbeitet werden. Die Löschung meiner Daten kann jederzeit beim Support beantragt werden."
+    },
+    "notifications": {
+      "newNotification": "neue Benachrichtigung",
+      "newNotifications": "neue Benachrichtigungen",
+      "connectAccepted": "Du bist jetzt vernetzt mit ",
+      "friendRequest": "Du hast eine Freundschaftsanfrage von ",
+      "gymgroupAccepted": "Sie haben die Anfrage angenommen von ",
+      "gymgroupRequest": "Sie haben eine Beitrittsanfrage erhalten von ",
+      "gymgroupRequestDeclined": "Sie haben die Beitrittsanfrage abgelehnt von ",
+      "sharedPlanWithYou": "hat einen Trainingsplan mit dir geteilt: ",
+      "likedYourPost": "hat deinen Post geliked: "
+    },
+    "connectWithFitFriendsandGymgroups": "Vernetze dich mit FitFriends und GymGroups",
+    "labelSearchFitFriends": "Suche nach FitFriends oder GymGroups",
+    "tabConnections": "Vernetzungen",
+    "tabNotifications": "Mitteilungen",
+    "tabPostings": "Posts",
+    "tabMember": "Mitglieder",
+    "yourConnections": "Deine Vernetzungen",
+    "yourGymGroups": "Deine GymGroups",
+    "yourMembers": "Deine Mitglieder",
+    "hidePost": "Verstecke den Beitrag",
+    "releaseHiddenPost": "Beitrag wieder freigeben",
+    "completeProfile": {
+      "changeYourProfileInformation": "Bearbeite deine Profilinformation!",
+      "createYourProfile": "Erstellen wir dein Profil!",
+      "uploadProfileImage": "Profilfoto hochladen",
+      "shareYourActiveState": "Teile deinen Aktiv-Status",
+      "infoActiveState": "Der Aktiv-Status wird in deinem Profil angezeigt, wenn du ein Workout startest. Es ist nur für deine FitFriends und für andere GymGroup-Mitglieder sichtbar.",
+      "tellUsYourAge": "Teile dein Alter mit uns",
+      "showInformationInProfile": "Information in meinem Profil anzeigen",
+      "whichGenderBelongTo": "Welches Geschlecht fühlst du dich zugehörig?",
+      "gender": "Geschlecht",
+      "chooseTagsThatDescribeYou": "Wähle Tags aus, die am besten zu dir passen.",
+      "yourInterests": "Deine Interessen",
+      "infoModalSuccessfullySaved": "Deine Daten wurden erfolgreich gespeichert.",
+      "shareInfoAboutGym": "Erzähle uns mehr über das Fitnessstudio",
+      "shareLinkToGymWebsite": "Teile den Link zu der Website",
+      "info": "Info",
+      "websitelink": "Website Link",
+      "personalInformation": "Persönliche Infos",
+      "gymOwnerInformation": "Inhaber des Gyms",
+      "gymLocation": "Standort des Gyms",
+      "birthdate": "Geburtsdatum"
+    },
+    "publicProfile": {
+      "connect": "Anfragen",
+      "pending": "Warten...",
+      "connected": "Entfernen",
+      "requestSent": "Anfrage gesendet"
+    },
+    "publicGymgroupProfile": {
+      "request": "Anfragen",
+      "pending": "Warten...",
+      "leave": "Verlassen",
+      "requestSent": "Anfrage gesendet",
+      "noMember": "Du bist leider kein Mitglied dieser GymGroup. Schicke eine Anfrage, um die Inhalte bald sehen zu können!",
+      "tabMembers": "Mitglieder",
+      "countMember1": "Mitglied",
+      "countMemberMore": "Mitglieder",
+      "noPostings": "Derzeit gibt es noch keine Postings..."
+    },
+    "settings": {
+      "deleteModalInfo": "Sind Sie sicher, dass Sie Ihr Konto löschen wollen?",
+      "titleSettings": "Einstellungen",
+      "completeYourProfile": "Meine Profilinfos",
+      "imprintSupport": "Impressum & Support",
+      "signOut": "Ausloggen",
+      "deleteAccount": "Account löschen",
+      "password": "Passwort",
+      "account": "Account",
+      "preferences": "Präferenzen",
+      "english": "Englisch",
+      "german": "Deutsch",
+      "chooseLanguage": "Wähle eine Sprache"
+    }
+  },
+  "common": {
+    "days": {
+      "monday": {
+        "short": "MO",
+        "long": "Montag"
+      },
+      "tuesday": {
+        "short": "DI",
+        "long": "Dienstag"
+      },
+      "wednesday": {
+        "short": "MI",
+        "long": "Mittwoch"
+      },
+      "thursday": {
+        "short": "DO",
+        "long": "Donnerstag"
+      },
+      "friday": {
+        "short": "FR",
+        "long": "Freitag"
+      },
+      "saturday": {
+        "short": "SA",
+        "long": "Samstag"
+      },
+      "sunday": {
+        "short": "SO",
+        "long": "Sonntag"
+      }
+    },
+    "noSuggestions": "keine Vorschläge...",
+    "passwordRequirements": {
+      "title": "Passwort-Anforderungen: ",
+      "minLength": "- mindestens 8 Zeichen",
+      "minOneLowerCase": "- mindestens 1 Kleinbuchstabe",
+      "minOneUpperCase": "- mindestens 1 Großbuchstabe",
+      "minOneNumber": "- mindestens 1 Nummer",
+      "minOneSymbol": "- mindestens 1 Symbol"
+    },
+    "errorMessages": {
+      "minLengthOf": "Eingabe muss mindestens folgende Länge haben: ",
+      "maxLengthOf": "Eingabe darf maximal folgende Länge haben: ",
+      "isRequired": "Eingabe ist erforderlich.",
+      "isRequiredLabel": " ist erforderlich.",
+      "doesNotMatchPattern": "Die Eingabe passt nicht zu dem Muster.",
+      "minValueOf": "Eingabe muss mindestens folgenden Wert haben: ",
+      "maxValueOf": "Eingabe darf maximal folgenden Wert haben: ",
+      "mustBeNumeric": "Eingabe muss numerisch sein.",
+      "existingEmail": "Bitte eine existierende E-Mail-Adresse verwenden.",
+      "strongerPassword": "Bitte ein stärkeres Passwort verwenden.",
+      "usernameNotAvailable": "Der Benutzername existiert bereits.",
+      "emailNotAvailable": "Die E-Mail-Adresse existiert bereits.",
+      "whiteSpaceDeteced": "Leerzeichen sind nicht erlaubt."
+    },
+    "infoMessages": {
+      "noAccessTitle": "Melde dich an, um diese Seite besuchen zu können.",
+      "noAccess": "Zugriff verweigert. Sie haben keine Erlaubnis für diese Seite.",
+      "waitingEmailConfirmationTitle": "Bitte checke deine Mails!",
+      "waitingEmailConfirmation": "Um die Registrierung abzuschließen, musst du deine E-Mail zuerst bestätigen.",
+      "waitingGymgroupConfirmationTitle": "Bitte checke deine Mails!",
+      "waitingGymgroupConfirmation": "Ihr GymGroup-Account wurde an die Administation verschickt. Sobald Ihre GymGroup verifiziert wurde, erhalten Sie eine E-Mail.",
+      "somethingWentWrongTitle": "Hoppala!",
+      "somethingWentWrong": "Etwas ist schief gelaufen... Bitte aktualisiere deine Seite."
+    }
+  },
+  "splashScreen": {
+    "createOwnTraining": "Erstellen Sie kostenlos Ihren eigenen Trainingsplan",
+    "empowerFitness": "Unterstützen Sie Ihre Fitnessreise mit unserer unterstützenden Gemeinschaft",
+    "registred": "Fitfriends angemeldet",
+    "gymsAreIn": "Fitnessstudios sind dabei",
+    "createShare": "Workout-Plan erstellen und freigeben",
+    "subtext1": "Erstelle deinen perfekten Plan für die Geräte deines Fitnessstudios und deine Ziele und sehe deinen Fortschritt",
+    "joinGroup": "Tritt einer Gym-Gruppe bei",
+    "subtext2": "Treten Sie einer Gym-Gruppe bei, treffen Sie sich mit aktiven Trainingsfreunden und teilen Sie Ihren persönlichen Trainingsplan oder erhalten Sie einen Trainingsplan von einem Freund.",
+    "stayTrack": "Am Ball bleiben",
+    "subtext3": "Gemeinsam trainieren, Pläne teilen, Fortschritte im Feed sehen und gemeinsam fit bleiben",
+    "getStartedForFree": "Melde dich kostenlos an!",
+    "registerNow": "Jetzt anmelden!",
+    "infoTextFitFriend": "Als FitFriend kannst du deine Trainings protokollieren, Mitglied einer GymGroup-Community werden und mit anderen FitFriends chatten!",
+    "infoTextGymGroup": "Als Fitnessstudio-Besitzer kann du deine eigene GymGroup erstellen, wo deine Mitglieder beitreten können und sich miteinander vernetzen.",
+    "orSignUp": "oder Registriere dich",
+    "whatIsAFitFriend": "Was ist ein FitFriend?",
+    "whatIsAGymGroup": "Was ist eine GymGroup?",
+    "textTraining": "Erstelle deine eigenen Trainingspläne. Protokolliere dein Training und verfolge deinen Fortschritt.",
+    "textCommunity": "Sei ein Teil der FitFriends-Community und stärke deine Fitness-Reise mit unserer Community!",
+    "textChat": "Chatte mit deinen FitFriends und teile deine Erfahrungen...",
+    "textProfile": "Erstelle dein eigenes Profil als FitFriend oder GymGroup.",
+    "titleSplashScreenTraining": "Trainingspläne für das Fitnessstudio",
+    "subTitleSplashScreenTraining": "Erstelle einen individuellen Plan angepasst auf deine Bedürfnisse und das Equipment in deinem Gym.",
+    "titleSplashScreenCommunity": "Lass dich von der Fitness-Community inspieren.",
+    "subTitleSplashScreenCommunity": "Vernetze dich mit anderen Fitness-Interessierten und teile deine Erfahrungen und Tipps."
+  }
+}

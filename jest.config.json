@@ -1,0 +1,20 @@
+{
+  "testMatch": [
+    "**/*.test.@(js|jsx|ts|tsx)"
+  ],
+  "roots": [
+    "<rootDir>/packages/common"
+  ],
+  "transform": {
+    "^.+\\.tsx?$": [
+      "ts-jest",
+      "./babel.config.js"
+    ]
+  },
+  "resolver": "./custom-resolver.js",
+  "moduleNameMapper": {
+    "\\.(jpg|jpeg|png|gif|eot|otf|webp|ttf|svg|woff|woff2|mp4|webm|wav|mp3|m4a|aac|oga)$": "<rootDir>/__mocks__/fileMock.js",
+    "\\.(css|less)$": "<rootDir>/__mocks__/styleMock.js",
+    "^.*[0-9]\\.sc.ts$": "<rootDir>/__mocks__/styleMock.js"
+  }
+}

@@ -1,0 +1,10 @@
+export enum UserStates {
+    UNKNOWN_USER,
+    EMAIL_CONFIRMATION_PENDING,
+    USER_CONFIRMED
+}
+
+export enum GymGroupStates {
+    GROUP_CONFIRMATION_PENDING,
+    GROUP_CONFIRMED
+}
